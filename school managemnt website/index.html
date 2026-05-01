@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Agaro TVT | Technical & Vocational Training Management</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="container nav-flex">
+      <div class="logo">
+        <h1>🏫 AGARO TVT</h1>
+        <span>Technical & Vocational Training Institute</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#management">Enrollment Hub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge"><i class="fas fa-graduation-cap"></i> Since 1998</span>
+        <h1>Empowering Ethiopia's <br>Future Workforce</h1>
+        <p>Agaro TVT delivers hands-on technical & vocational training across 6+ modern departments. Industry-ready skills, innovation, and excellence.</p>
+        <div class="btn-group">
+          <button class="btn-primary" id="enrollHeroBtn"><i class="fas fa-user-plus"></i> Enroll Now</button>
+          <button class="btn-outline" id="exploreBtn">Explore Programs</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card"><div class="stat-number" id="totalStudentsStat">0</div><div>Active Students</div></div>
+        <div class="stat-card"><div class="stat-number">6+</div><div>Departments</div></div>
+        <div class="stat-card"><div class="stat-number">18+</div><div>Fields of Study</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="departments">
+    <div class="container">
+      <h2 class="section-title">Academic & Technical Departments</h2>
+      <div class="cards-grid" id="deptGrid"></div>
+      <div style="margin-top: 3rem; text-align: center;">
+        <h3 style="font-weight: 600;">🌟 Specialized Training Fields</h3>
+        <div class="fields-wrapper" id="fieldsContainer"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="management" style="background: #f1f5f9;">
+    <div class="container">
+      <h2 class="section-title">📋 Student Enrollment Manager</h2>
+      <div class="management-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 1.5rem;">
+          <h3><i class="fas fa-users"></i> Manage Student Records</h3>
+          <button id="clearAllBtn" class="action-btn"><i class="fas fa-trash-alt"></i> Clear All</button>
+        </div>
+        <div class="enroll-form">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="studentName" placeholder="e.g., Hana Desta" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label>Select Department</label>
+            <select id="studentDept"></select>
+          </div>
+          <div class="form-group">
+            <button id="addStudentBtn" class="btn-primary" style="margin-top: 1.4rem;"><i class="fas fa-plus-circle"></i> Enroll Student</button>
+          </div>
+        </div>
+        <div class="student-table">
+          <table id="studentTable">
+            <thead>
+              <tr><th>#</th><th>Student Name</th><th>Department</th><th>Enrolled Date</th><th>Action</th></tr>
+            </thead>
+            <tbody id="studentTableBody">
+ <tr><td colspan="5" style="text-align:center;">Loading students...</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="info-text"><i class="fas fa-database"></i> Data saved locally. Add, edit, search, sort, or export your student list.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-form">
+        <form id="contactForm">
+          <div style="display: flex; gap:1rem; flex-wrap:wrap; margin-bottom:1rem;">
+            <div style="flex:1"><input type="text" placeholder="Your Name" id="contactName" required style="width:100%; padding:0.75rem; border-radius:12px; border:1px solid #ccc;"></div>
+            <div style="flex:1"><input type="email" placeholder="Email Address" id="contactEmail" required style="width:100%; padding:0.75rem; border-radius:12px; border:1px solid #ccc;"></div>
+          </div>
+          <textarea rows="3" placeholder="Your message about admissions, courses, or partnership..." id="contactMsg" style="width:100%; border-radius:12px; border:1px solid #ccc; padding:0.75rem; margin-bottom:1rem;"></textarea>
+          <button type="submit" class="btn-primary" style="width:100%"><i class="fas fa-paper-plane"></i> Send Inquiry</button>
+        </form>
+        <div style="margin-top: 1.5rem; text-align:center; font-size:0.9rem;">
+          <i class="fas fa-map-marker-alt"></i> Agaro Town, Oromia Region, Ethiopia &nbsp;|&nbsp;
+          <i class="fas fa-phone-alt"></i> +251-47-112-3344
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Agaro Technical & Vocational Training (TVT) — Building skilled experts for tomorrow's industry.</p>
+      <p style="margin-top:0.5rem"><i class="fas fa-chalkboard-user"></i> Competency based training | Modern workshops | Campus placement support</p>
+    </div>
+  </footer>
+
+  <script src="javascript.js "></script>
+</body>
+</html>
